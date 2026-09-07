@@ -1,1 +1,1 @@
-today we play LOL at ariq house
+Why does github have wikis? Just use fandom.com
